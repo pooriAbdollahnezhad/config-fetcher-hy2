@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T04:05:33.509704+00:00",
+  "timestamp": "2026-12-25T12:54:25.590384+00:00",
   "channels": [
     {
       "url": "https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/T,H#hy2",
@@ -8,11 +8,11 @@
         "total_configs": 57596,
         "valid_configs": 10,
         "unique_configs": 10,
-        "avg_response_time": 0.06,
+        "avg_response_time": 0.12,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 74.91,
-        "last_success": "2026-12-25T04:05:31.356828+00:00",
+        "overall_score": 74.83,
+        "last_success": "2026-12-25T12:54:23.457163+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 10,
@@ -34,8 +34,8 @@
         "avg_response_time": 0.06,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 75.25,
-        "last_success": "2026-12-25T04:05:33.508809+00:00",
+        "overall_score": 75.24,
+        "last_success": "2026-12-25T12:54:25.589748+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 73,
